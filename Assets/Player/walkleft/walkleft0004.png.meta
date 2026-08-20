@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: d5f0f4e5672fb60499dec39d3b9e24bb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7638102743632100019
+    second: walkleft0004_0
+  - first:
+      213: 4237298786544103843
+    second: walkleft0004_1
+  - first:
+      213: 2859758688910181800
+    second: walkleft0004_2
+  - first:
+      213: -8374224267930409682
+    second: walkleft0004_3
+  - first:
+      213: -3461647301069749803
+    second: walkleft0004_4
+  - first:
+      213: 7134963397404008814
+    second: walkleft0004_5
+  - first:
+      213: 2887799651353316546
+    second: walkleft0004_6
+  - first:
+      213: -200457512764965899
+    second: walkleft0004_7
+  - first:
+      213: -114062861347637367
+    second: walkleft0004_8
+  - first:
+      213: 8272932779186335096
+    second: walkleft0004_9
+  - first:
+      213: -814613869263866625
+    second: walkleft0004_10
+  - first:
+      213: -1016750041887079124
+    second: walkleft0004_11
+  - first:
+      213: 446859564399911092
+    second: walkleft0004_12
+  - first:
+      213: -2185502914140391247
+    second: walkleft0004_13
+  - first:
+      213: 933901602624174731
+    second: walkleft0004_14
+  - first:
+      213: 2308491087521383260
+    second: walkleft0004_15
+  - first:
+      213: -6376630585362853400
+    second: walkleft0004_16
+  - first:
+      213: 4955110217157324016
+    second: walkleft0004_17
+  - first:
+      213: -1369406250826677608
+    second: walkleft0004_18
+  - first:
+      213: -184222641856886061
+    second: walkleft0004_19
+  - first:
+      213: -7957736167835610070
+    second: walkleft0004_20
+  - first:
+      213: 1770413147198267224
+    second: walkleft0004_21
+  - first:
+      213: 8128745726490673716
+    second: walkleft0004_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: walkleft0004_0
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 573
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bab0281afdfff960800000000000000
+      internalID: 7638102743632100019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_1
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 593
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1b723dbc8edca30800000000000000
+      internalID: 4237298786544103843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_2
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 584
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a504db3067efa720800000000000000
+      internalID: 2859758688910181800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_3
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 569
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e256d889567c8cb80800000000000000
+      internalID: -8374224267930409682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_4
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 575
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d14c0ace12c5ffc0800000000000000
+      internalID: -3461647301069749803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_5
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 592
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e612ea3486b740360800000000000000
+      internalID: 7134963397404008814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_6
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 534
+        width: 50
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc49619b76831820800000000000000
+      internalID: 2887799651353316546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_7
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 505
+        width: 139
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbf51744f4d73df0800000000000000
+      internalID: -200457512764965899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_8
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 557
+        width: 46
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9873f439e64ca6ef0800000000000000
+      internalID: -114062861347637367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_9
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 569
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d2612e78c5fc270800000000000000
+      internalID: 8272932779186335096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_10
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 517
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4bb6d7009e1b4f0800000000000000
+      internalID: -814613869263866625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_11
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 449
+        width: 20
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2505ff4937c3e1f0800000000000000
+      internalID: -1016750041887079124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_12
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 484
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0ea800860933600800000000000000
+      internalID: 446859564399911092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_13
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 483
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8b41bcda88ba1e0800000000000000
+      internalID: -2185502914140391247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_14
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 446
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8af49f3f82e5fc00800000000000000
+      internalID: 933901602624174731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_15
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 488
+        width: 47
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c530ed6c968690020800000000000000
+      internalID: 2308491087521383260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_16
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 464
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e15e877448a187a0800000000000000
+      internalID: -6376630585362853400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_17
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 455
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc229c3d7614c440800000000000000
+      internalID: 4955110217157324016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_18
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 439
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892c6423544eefce0800000000000000
+      internalID: -1369406250826677608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_19
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 383
+        width: 73
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da4988bb72817df0800000000000000
+      internalID: -184222641856886061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_20
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 413
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2451e30e11709190800000000000000
+      internalID: -7957736167835610070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_21
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 406
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f1f689065c19810800000000000000
+      internalID: 1770413147198267224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walkleft0004_22
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 394
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43283f89b2b1fc070800000000000000
+      internalID: 8128745726490673716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      walkleft0004_0: 7638102743632100019
+      walkleft0004_1: 4237298786544103843
+      walkleft0004_10: -814613869263866625
+      walkleft0004_11: -1016750041887079124
+      walkleft0004_12: 446859564399911092
+      walkleft0004_13: -2185502914140391247
+      walkleft0004_14: 933901602624174731
+      walkleft0004_15: 2308491087521383260
+      walkleft0004_16: -6376630585362853400
+      walkleft0004_17: 4955110217157324016
+      walkleft0004_18: -1369406250826677608
+      walkleft0004_19: -184222641856886061
+      walkleft0004_2: 2859758688910181800
+      walkleft0004_20: -7957736167835610070
+      walkleft0004_21: 1770413147198267224
+      walkleft0004_22: 8128745726490673716
+      walkleft0004_3: -8374224267930409682
+      walkleft0004_4: -3461647301069749803
+      walkleft0004_5: 7134963397404008814
+      walkleft0004_6: 2887799651353316546
+      walkleft0004_7: -200457512764965899
+      walkleft0004_8: -114062861347637367
+      walkleft0004_9: 8272932779186335096
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

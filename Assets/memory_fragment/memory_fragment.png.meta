@@ -1,0 +1,432 @@
+fileFormatVersion: 2
+guid: 56f9ee106d36f4231b8ef663b27fb853
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6650717320178269258
+    second: memory_fragment_0
+  - first:
+      213: 9097404248030461168
+    second: memory_fragment_1
+  - first:
+      213: 2368625758573319304
+    second: memory_fragment_2
+  - first:
+      213: 6401948917543885550
+    second: memory_fragment_3
+  - first:
+      213: 5395823891774299829
+    second: memory_fragment_4
+  - first:
+      213: -5296314419133232386
+    second: memory_fragment_5
+  - first:
+      213: 1169327731324772403
+    second: memory_fragment_6
+  - first:
+      213: 7826416008570513475
+    second: memory_fragment_7
+  - first:
+      213: -7893946617165293553
+    second: memory_fragment_8
+  - first:
+      213: -169049018899289581
+    second: memory_fragment_9
+  - first:
+      213: 469041905537081652
+    second: memory_fragment_10
+  - first:
+      213: 8874940622630654229
+    second: memory_fragment_11
+  - first:
+      213: -6520964754157911656
+    second: memory_fragment_12
+  - first:
+      213: -8860670152261702425
+    second: memory_fragment_13
+  - first:
+      213: 5725206150120118356
+    second: memory_fragment_14
+  - first:
+      213: -2039774859935906837
+    second: memory_fragment_15
+  - first:
+      213: 6205085879516437515
+    second: memory_fragment_16
+  - first:
+      213: -88967497576521790
+    second: memory_fragment_17
+  - first:
+      213: 282488769038429890
+    second: memory_fragment_18
+  - first:
+      213: 4494369435784016759
+    second: memory_fragment_19
+  - first:
+      213: -8942856707242032852
+    second: memory_fragment_20
+  - first:
+      213: -3296798778724697681
+    second: memory_fragment_21
+  - first:
+      213: -8508491532003234867
+    second: memory_fragment_22
+  - first:
+      213: -8903308738414103163
+    second: memory_fragment_23
+  - first:
+      213: 7545876628253061266
+    second: memory_fragment_24
+  - first:
+      213: 4938157933146081589
+    second: memory_fragment_25
+  - first:
+      213: -3451604490526662414
+    second: memory_fragment_26
+  - first:
+      213: 747544769635719759
+    second: memory_fragment_27
+  - first:
+      213: -6730479537998599889
+    second: memory_fragment_28
+  - first:
+      213: 304998680026326968
+    second: memory_fragment_29
+  - first:
+      213: 374594454874058368
+    second: memory_fragment_30
+  - first:
+      213: 3205336018449062479
+    second: memory_fragment_31
+  - first:
+      213: 3376115348977589709
+    second: memory_fragment_32
+  - first:
+      213: 3456089776563422283
+    second: memory_fragment_33
+  - first:
+      213: 5666386640854268243
+    second: memory_fragment_34
+  - first:
+      213: -2978923852523507503
+    second: memory_fragment_35
+  - first:
+      213: 807187897657958461
+    second: memory_fragment_36
+  - first:
+      213: 2235522237694326158
+    second: memory_fragment_37
+  - first:
+      213: -5244396405231729897
+    second: memory_fragment_38
+  - first:
+      213: 8094599739252725201
+    second: memory_fragment_39
+  - first:
+      213: -1159451860248107605
+    second: memory_fragment_40
+  - first:
+      213: -3101668160949137557
+    second: memory_fragment_41
+  - first:
+      213: 2279158728196840224
+    second: memory_fragment_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: memory_fragment_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 682
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c73ca6a281c4c50800000000000000
+      internalID: 6650717320178269258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: memory_fragment_1
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 768
+        width: 682
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc3cf5a6f8704e70800000000000000
+      internalID: 9097404248030461168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: memory_fragment_2
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 768
+        width: 682
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8845a91f39c0fd020800000000000000
+      internalID: 2368625758573319304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: memory_fragment_3
+      rect:
+        serializedVersion: 2
+        x: 2046
+        y: 768
+        width: 682
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea566c1f9a48d850800000000000000
+      internalID: 6401948917543885550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: memory_fragment_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 682
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bed5c3cd31d1ea40800000000000000
+      internalID: 5395823891774299829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: memory_fragment_5
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 0
+        width: 682
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efac8ccc816bf76b0800000000000000
+      internalID: -5296314419133232386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: memory_fragment_6
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 0
+        width: 682
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33060a350694a3010800000000000000
+      internalID: 1169327731324772403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: memory_fragment_7
+      rect:
+        serializedVersion: 2
+        x: 2046
+        y: 0
+        width: 682
+        height: 768
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348a647c4e30d9c60800000000000000
+      internalID: 7826416008570513475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4527e3a8715024960815a0387b272ea1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":682.0,"y":768.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      memory_fragment_0: 6650717320178269258
+      memory_fragment_1: 9097404248030461168
+      memory_fragment_2: 2368625758573319304
+      memory_fragment_3: 6401948917543885550
+      memory_fragment_4: 5395823891774299829
+      memory_fragment_5: -5296314419133232386
+      memory_fragment_6: 1169327731324772403
+      memory_fragment_7: 7826416008570513475
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

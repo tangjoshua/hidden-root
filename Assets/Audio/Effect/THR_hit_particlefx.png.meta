@@ -1,0 +1,582 @@
+fileFormatVersion: 2
+guid: 470b755261e334625aa5c172499d2bc8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8352032766604349697
+    second: THR_hit_particlefx_0
+  - first:
+      213: 2495151712146215888
+    second: THR_hit_particlefx_1
+  - first:
+      213: 652548391290834727
+    second: THR_hit_particlefx_2
+  - first:
+      213: -1833948394524420053
+    second: THR_hit_particlefx_3
+  - first:
+      213: -4608817482442924880
+    second: THR_hit_particlefx_4
+  - first:
+      213: -4464471598504208051
+    second: THR_hit_particlefx_5
+  - first:
+      213: -3337709417027962567
+    second: THR_hit_particlefx_6
+  - first:
+      213: -3596544929315759365
+    second: THR_hit_particlefx_7
+  - first:
+      213: -7815875798676889973
+    second: THR_hit_particlefx_8
+  - first:
+      213: 8026116917255636738
+    second: THR_hit_particlefx_9
+  - first:
+      213: 2927318319937795638
+    second: THR_hit_particlefx_10
+  - first:
+      213: 9205911188396839606
+    second: THR_hit_particlefx_11
+  - first:
+      213: 8977616938161454305
+    second: THR_hit_particlefx_12
+  - first:
+      213: 162739892809849091
+    second: THR_hit_particlefx_13
+  - first:
+      213: -8035393558411623357
+    second: THR_hit_particlefx_14
+  - first:
+      213: 4332461193985040807
+    second: THR_hit_particlefx_15
+  - first:
+      213: 2365311282264446563
+    second: THR_hit_particlefx_16
+  - first:
+      213: 3032683105875117136
+    second: THR_hit_particlefx_17
+  - first:
+      213: -1723402489122361207
+    second: THR_hit_particlefx_18
+  - first:
+      213: -7975117463901652712
+    second: THR_hit_particlefx_19
+  - first:
+      213: 8067219478396628071
+    second: THR_hit_particlefx_20
+  - first:
+      213: -9187570383083150657
+    second: THR_hit_particlefx_21
+  - first:
+      213: 2073872224931073611
+    second: THR_hit_particlefx_22
+  - first:
+      213: -7159477057899120706
+    second: THR_hit_particlefx_23
+  - first:
+      213: -6264531229360426599
+    second: THR_hit_particlefx_24
+  - first:
+      213: -169579841288685678
+    second: THR_hit_particlefx_25
+  - first:
+      213: -3576938765971914424
+    second: THR_hit_particlefx_26
+  - first:
+      213: -4741151548027493941
+    second: THR_hit_particlefx_27
+  - first:
+      213: -3851104601714058361
+    second: THR_hit_particlefx_28
+  - first:
+      213: 8157378948695368873
+    second: THR_hit_particlefx_29
+  - first:
+      213: -8769447004548427841
+    second: THR_hit_particlefx_30
+  - first:
+      213: -2213975654369343901
+    second: THR_hit_particlefx_31
+  - first:
+      213: -9142683886461274040
+    second: THR_hit_particlefx_32
+  - first:
+      213: 6055308109845491886
+    second: THR_hit_particlefx_33
+  - first:
+      213: -6319572235091340932
+    second: THR_hit_particlefx_34
+  - first:
+      213: -4841854315724606045
+    second: THR_hit_particlefx_35
+  - first:
+      213: -8800732815050520635
+    second: THR_hit_particlefx_36
+  - first:
+      213: 3000542256536999289
+    second: THR_hit_particlefx_37
+  - first:
+      213: 6984973603455303418
+    second: THR_hit_particlefx_38
+  - first:
+      213: 7397930849362714035
+    second: THR_hit_particlefx_39
+  - first:
+      213: -2716011610778428385
+    second: THR_hit_particlefx_40
+  - first:
+      213: 5410894928433471206
+    second: THR_hit_particlefx_41
+  - first:
+      213: 1090402497457250774
+    second: THR_hit_particlefx_42
+  - first:
+      213: 1784115947149212660
+    second: THR_hit_particlefx_43
+  - first:
+      213: -2510936745052345833
+    second: THR_hit_particlefx_44
+  - first:
+      213: 6476486207120125980
+    second: THR_hit_particlefx_45
+  - first:
+      213: 6375520409766948084
+    second: THR_hit_particlefx_46
+  - first:
+      213: 5344417085516177752
+    second: THR_hit_particlefx_47
+  - first:
+      213: -7221170144581578767
+    second: THR_hit_particlefx_48
+  - first:
+      213: -6065837558749658344
+    second: THR_hit_particlefx_49
+  - first:
+      213: 4562603634312256910
+    second: THR_hit_particlefx_50
+  - first:
+      213: -4658212573849267347
+    second: THR_hit_particlefx_51
+  - first:
+      213: 2488612217000082512
+    second: THR_hit_particlefx_52
+  - first:
+      213: 5287071753561686959
+    second: THR_hit_particlefx_53
+  - first:
+      213: 2133078262162399249
+    second: THR_hit_particlefx_54
+  - first:
+      213: 7884794256552722762
+    second: THR_hit_particlefx_55
+  - first:
+      213: -310203099936735267
+    second: THR_hit_particlefx_56
+  - first:
+      213: 7167919227766753606
+    second: THR_hit_particlefx_57
+  - first:
+      213: 1182995468318079934
+    second: THR_hit_particlefx_58
+  - first:
+      213: 6950932025769778462
+    second: THR_hit_particlefx_59
+  - first:
+      213: 7739490211268935121
+    second: THR_hit_particlefx_60
+  - first:
+      213: 1512947006670337539
+    second: THR_hit_particlefx_61
+  - first:
+      213: 7847357166777360942
+    second: THR_hit_particlefx_62
+  - first:
+      213: -4587846161236082910
+    second: THR_hit_particlefx_63
+  - first:
+      213: 9153125303405195744
+    second: THR_hit_particlefx_64
+  - first:
+      213: 7140074474115638199
+    second: THR_hit_particlefx_65
+  - first:
+      213: -7518715995679713521
+    second: THR_hit_particlefx_66
+  - first:
+      213: 6207816419032814256
+    second: THR_hit_particlefx_67
+  - first:
+      213: -6188181526862906695
+    second: THR_hit_particlefx_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: THR_hit_particlefx_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffeef12237e971c80800000000000000
+      internalID: -8352032766604349697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THR_hit_particlefx_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3de27234f80a220800000000000000
+      internalID: 2495151712146215888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THR_hit_particlefx_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f84a5fd415e0900800000000000000
+      internalID: 652548391290834727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THR_hit_particlefx_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2859ffd6a18c86e0800000000000000
+      internalID: -1833948394524420053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THR_hit_particlefx_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc11641be03a00c0800000000000000
+      internalID: -4608817482442924880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THR_hit_particlefx_5
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4916552cb20b02c0800000000000000
+      internalID: -4464471598504208051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THR_hit_particlefx_6
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939729a18f21ea1d0800000000000000
+      internalID: -3337709417027962567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THR_hit_particlefx_7
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfad66d2171861ec0800000000000000
+      internalID: -3596544929315759365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THR_hit_particlefx_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e9a431f5e688390800000000000000
+      internalID: -7815875798676889973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THR_hit_particlefx_9
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20786c2efce726f60800000000000000
+      internalID: 8026116917255636738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 098f9a1f210e7436685379532ed42b7d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      THR_hit_particlefx_0: -8352032766604349697
+      THR_hit_particlefx_1: 2495151712146215888
+      THR_hit_particlefx_2: 652548391290834727
+      THR_hit_particlefx_3: -1833948394524420053
+      THR_hit_particlefx_4: -4608817482442924880
+      THR_hit_particlefx_5: -4464471598504208051
+      THR_hit_particlefx_6: -3337709417027962567
+      THR_hit_particlefx_7: -3596544929315759365
+      THR_hit_particlefx_8: -7815875798676889973
+      THR_hit_particlefx_9: 8026116917255636738
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

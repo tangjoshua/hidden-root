@@ -1,0 +1,813 @@
+fileFormatVersion: 2
+guid: 37df671f576664103a815f2ebb724ea9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8694540176187992519
+    second: THF_MemoryPiece_ParticleFX_spritesheet_0
+  - first:
+      213: -2987192490214252415
+    second: THF_MemoryPiece_ParticleFX_spritesheet_1
+  - first:
+      213: 168746457780617719
+    second: THF_MemoryPiece_ParticleFX_spritesheet_2
+  - first:
+      213: 5168360332606181684
+    second: THF_MemoryPiece_ParticleFX_spritesheet_3
+  - first:
+      213: 8905653068919601
+    second: THF_MemoryPiece_ParticleFX_spritesheet_4
+  - first:
+      213: 1342285860106938270
+    second: THF_MemoryPiece_ParticleFX_spritesheet_5
+  - first:
+      213: -5748978112987596541
+    second: THF_MemoryPiece_ParticleFX_spritesheet_6
+  - first:
+      213: 4190054778790933972
+    second: THF_MemoryPiece_ParticleFX_spritesheet_7
+  - first:
+      213: -3996551842488236323
+    second: THF_MemoryPiece_ParticleFX_spritesheet_8
+  - first:
+      213: 2327216238142790304
+    second: THF_MemoryPiece_ParticleFX_spritesheet_9
+  - first:
+      213: -2086513391505746210
+    second: THF_MemoryPiece_ParticleFX_spritesheet_10
+  - first:
+      213: 4422459952573897627
+    second: THF_MemoryPiece_ParticleFX_spritesheet_11
+  - first:
+      213: -4284361672946098574
+    second: THF_MemoryPiece_ParticleFX_spritesheet_12
+  - first:
+      213: 9136474260477319317
+    second: THF_MemoryPiece_ParticleFX_spritesheet_13
+  - first:
+      213: -4950708606598590128
+    second: THF_MemoryPiece_ParticleFX_spritesheet_14
+  - first:
+      213: 4313725437485408502
+    second: THF_MemoryPiece_ParticleFX_spritesheet_15
+  - first:
+      213: 8650190113360534657
+    second: THF_MemoryPiece_ParticleFX_spritesheet_16
+  - first:
+      213: -1810248513153637811
+    second: THF_MemoryPiece_ParticleFX_spritesheet_17
+  - first:
+      213: -8056746813656051576
+    second: THF_MemoryPiece_ParticleFX_spritesheet_18
+  - first:
+      213: 6630095803852087507
+    second: THF_MemoryPiece_ParticleFX_spritesheet_19
+  - first:
+      213: 6205732096686864641
+    second: THF_MemoryPiece_ParticleFX_spritesheet_20
+  - first:
+      213: -7548485932745824963
+    second: THF_MemoryPiece_ParticleFX_spritesheet_21
+  - first:
+      213: 8058254863222872255
+    second: THF_MemoryPiece_ParticleFX_spritesheet_22
+  - first:
+      213: 6876911844307178474
+    second: THF_MemoryPiece_ParticleFX_spritesheet_23
+  - first:
+      213: 8998525050290045021
+    second: THF_MemoryPiece_ParticleFX_spritesheet_24
+  - first:
+      213: 153071303753552142
+    second: THF_MemoryPiece_ParticleFX_spritesheet_25
+  - first:
+      213: -8986175889848115054
+    second: THF_MemoryPiece_ParticleFX_spritesheet_26
+  - first:
+      213: -6940825159352386568
+    second: THF_MemoryPiece_ParticleFX_spritesheet_27
+  - first:
+      213: 8994264320690507787
+    second: THF_MemoryPiece_ParticleFX_spritesheet_28
+  - first:
+      213: 8874405523748707577
+    second: THF_MemoryPiece_ParticleFX_spritesheet_29
+  - first:
+      213: -8632316146104048588
+    second: THF_MemoryPiece_ParticleFX_spritesheet_30
+  - first:
+      213: 8155239155923185288
+    second: THF_MemoryPiece_ParticleFX_spritesheet_31
+  - first:
+      213: -7029738495961818626
+    second: THF_MemoryPiece_ParticleFX_spritesheet_32
+  - first:
+      213: 3912311388641301864
+    second: THF_MemoryPiece_ParticleFX_spritesheet_33
+  - first:
+      213: -9157788739853802996
+    second: THF_MemoryPiece_ParticleFX_spritesheet_34
+  - first:
+      213: -1007089953559618710
+    second: THF_MemoryPiece_ParticleFX_spritesheet_35
+  - first:
+      213: -2279109997016543716
+    second: THF_MemoryPiece_ParticleFX_spritesheet_36
+  - first:
+      213: 748644582233656543
+    second: THF_MemoryPiece_ParticleFX_spritesheet_37
+  - first:
+      213: 7909593772905834456
+    second: THF_MemoryPiece_ParticleFX_spritesheet_38
+  - first:
+      213: -2168543691571740323
+    second: THF_MemoryPiece_ParticleFX_spritesheet_39
+  - first:
+      213: 5010542020935614500
+    second: THF_MemoryPiece_ParticleFX_spritesheet_40
+  - first:
+      213: -915614604166684074
+    second: THF_MemoryPiece_ParticleFX_spritesheet_41
+  - first:
+      213: 7743494132113440798
+    second: THF_MemoryPiece_ParticleFX_spritesheet_42
+  - first:
+      213: 587712540800489502
+    second: THF_MemoryPiece_ParticleFX_spritesheet_43
+  - first:
+      213: -252340818699397740
+    second: THF_MemoryPiece_ParticleFX_spritesheet_44
+  - first:
+      213: -1677798874512829822
+    second: THF_MemoryPiece_ParticleFX_spritesheet_45
+  - first:
+      213: 9036365669765776042
+    second: THF_MemoryPiece_ParticleFX_spritesheet_46
+  - first:
+      213: -9144121427100076018
+    second: THF_MemoryPiece_ParticleFX_spritesheet_47
+  - first:
+      213: 5479700915257966215
+    second: THF_MemoryPiece_ParticleFX_spritesheet_48
+  - first:
+      213: 2517743436200664740
+    second: THF_MemoryPiece_ParticleFX_spritesheet_49
+  - first:
+      213: -1896680615016808697
+    second: THF_MemoryPiece_ParticleFX_spritesheet_50
+  - first:
+      213: -3650754511780968359
+    second: THF_MemoryPiece_ParticleFX_spritesheet_51
+  - first:
+      213: 7513947413800757644
+    second: THF_MemoryPiece_ParticleFX_spritesheet_52
+  - first:
+      213: 7997271101182036094
+    second: THF_MemoryPiece_ParticleFX_spritesheet_53
+  - first:
+      213: -3842944433924402503
+    second: THF_MemoryPiece_ParticleFX_spritesheet_54
+  - first:
+      213: 4902135063882100407
+    second: THF_MemoryPiece_ParticleFX_spritesheet_55
+  - first:
+      213: 2838011647508735016
+    second: THF_MemoryPiece_ParticleFX_spritesheet_56
+  - first:
+      213: -136487956010180066
+    second: THF_MemoryPiece_ParticleFX_spritesheet_57
+  - first:
+      213: 5195852558293183412
+    second: THF_MemoryPiece_ParticleFX_spritesheet_58
+  - first:
+      213: 6364659421586062320
+    second: THF_MemoryPiece_ParticleFX_spritesheet_59
+  - first:
+      213: -80198211999262297
+    second: THF_MemoryPiece_ParticleFX_spritesheet_60
+  - first:
+      213: 788618941707170551
+    second: THF_MemoryPiece_ParticleFX_spritesheet_61
+  - first:
+      213: 1389615947033584030
+    second: THF_MemoryPiece_ParticleFX_spritesheet_62
+  - first:
+      213: 7590835104036434939
+    second: THF_MemoryPiece_ParticleFX_spritesheet_63
+  - first:
+      213: 935021911838775325
+    second: THF_MemoryPiece_ParticleFX_spritesheet_64
+  - first:
+      213: -2004675683840448811
+    second: THF_MemoryPiece_ParticleFX_spritesheet_65
+  - first:
+      213: -6589424919214349510
+    second: THF_MemoryPiece_ParticleFX_spritesheet_66
+  - first:
+      213: 4692128924479813572
+    second: THF_MemoryPiece_ParticleFX_spritesheet_67
+  - first:
+      213: 8676397513479806066
+    second: THF_MemoryPiece_ParticleFX_spritesheet_68
+  - first:
+      213: -2410914747222012283
+    second: THF_MemoryPiece_ParticleFX_spritesheet_69
+  - first:
+      213: 5975132516517509031
+    second: THF_MemoryPiece_ParticleFX_spritesheet_70
+  - first:
+      213: 1382936517291479808
+    second: THF_MemoryPiece_ParticleFX_spritesheet_71
+  - first:
+      213: -1427343125200716602
+    second: THF_MemoryPiece_ParticleFX_spritesheet_72
+  - first:
+      213: 7916898950181704040
+    second: THF_MemoryPiece_ParticleFX_spritesheet_73
+  - first:
+      213: 1243900691307852161
+    second: THF_MemoryPiece_ParticleFX_spritesheet_74
+  - first:
+      213: 8383107182274993954
+    second: THF_MemoryPiece_ParticleFX_spritesheet_75
+  - first:
+      213: -7914308243835764309
+    second: THF_MemoryPiece_ParticleFX_spritesheet_76
+  - first:
+      213: -4013824330981055
+    second: THF_MemoryPiece_ParticleFX_spritesheet_77
+  - first:
+      213: -2887721414805050673
+    second: THF_MemoryPiece_ParticleFX_spritesheet_78
+  - first:
+      213: 5383901908612311119
+    second: THF_MemoryPiece_ParticleFX_spritesheet_79
+  - first:
+      213: 6261002883749173650
+    second: THF_MemoryPiece_ParticleFX_spritesheet_80
+  - first:
+      213: 158966825659077511
+    second: THF_MemoryPiece_ParticleFX_spritesheet_81
+  - first:
+      213: 1339527948653271653
+    second: THF_MemoryPiece_ParticleFX_spritesheet_82
+  - first:
+      213: -6276136177368366125
+    second: THF_MemoryPiece_ParticleFX_spritesheet_83
+  - first:
+      213: 4902641810106075216
+    second: THF_MemoryPiece_ParticleFX_spritesheet_84
+  - first:
+      213: -5985131277667493295
+    second: THF_MemoryPiece_ParticleFX_spritesheet_85
+  - first:
+      213: 474880491416277630
+    second: THF_MemoryPiece_ParticleFX_spritesheet_86
+  - first:
+      213: -6335763274428352225
+    second: THF_MemoryPiece_ParticleFX_spritesheet_87
+  - first:
+      213: -149770503781064322
+    second: THF_MemoryPiece_ParticleFX_spritesheet_88
+  - first:
+      213: -1553625882623752140
+    second: THF_MemoryPiece_ParticleFX_spritesheet_89
+  - first:
+      213: -6039937598576405794
+    second: THF_MemoryPiece_ParticleFX_spritesheet_90
+  - first:
+      213: 7478924283910105287
+    second: THF_MemoryPiece_ParticleFX_spritesheet_91
+  - first:
+      213: -763281298809635712
+    second: THF_MemoryPiece_ParticleFX_spritesheet_92
+  - first:
+      213: 2459008706007261908
+    second: THF_MemoryPiece_ParticleFX_spritesheet_93
+  - first:
+      213: 1304409620466256622
+    second: THF_MemoryPiece_ParticleFX_spritesheet_94
+  - first:
+      213: -8478053910201207929
+    second: THF_MemoryPiece_ParticleFX_spritesheet_95
+  - first:
+      213: -3882090131368975882
+    second: THF_MemoryPiece_ParticleFX_spritesheet_96
+  - first:
+      213: -3272048134371974705
+    second: THF_MemoryPiece_ParticleFX_spritesheet_97
+  - first:
+      213: 1425291712192454699
+    second: THF_MemoryPiece_ParticleFX_spritesheet_98
+  - first:
+      213: -292144420514335764
+    second: THF_MemoryPiece_ParticleFX_spritesheet_99
+  - first:
+      213: 3113817001465021760
+    second: THF_MemoryPiece_ParticleFX_spritesheet_100
+  - first:
+      213: 224145995563123712
+    second: THF_MemoryPiece_ParticleFX_spritesheet_101
+  - first:
+      213: 1329113589955370621
+    second: THF_MemoryPiece_ParticleFX_spritesheet_102
+  - first:
+      213: 4593157119697307681
+    second: THF_MemoryPiece_ParticleFX_spritesheet_103
+  - first:
+      213: -4226479228926237266
+    second: THF_MemoryPiece_ParticleFX_spritesheet_104
+  - first:
+      213: 4068800763985702551
+    second: THF_MemoryPiece_ParticleFX_spritesheet_105
+  - first:
+      213: 1022881972164710830
+    second: THF_MemoryPiece_ParticleFX_spritesheet_106
+  - first:
+      213: -2508919427658519134
+    second: THF_MemoryPiece_ParticleFX_spritesheet_107
+  - first:
+      213: -2153746029020621148
+    second: THF_MemoryPiece_ParticleFX_spritesheet_108
+  - first:
+      213: 172957567404769990
+    second: THF_MemoryPiece_ParticleFX_spritesheet_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: THF_MemoryPiece_ParticleFX_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f4385a93e516486495e7a4b048f91c5
+      internalID: 243414349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THF_MemoryPiece_ParticleFX_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fbd3768f84284b5f830b486cb3c4596
+      internalID: -1926256457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THF_MemoryPiece_ParticleFX_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b0a3e1b97f3e472980f20aa766d29ac
+      internalID: 1875849418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THF_MemoryPiece_ParticleFX_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e69dec34991c4487e90f01115d1a3627
+      internalID: -131879316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THF_MemoryPiece_ParticleFX_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b56e106790db5472cb90f85802e299c3
+      internalID: 814550554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THF_MemoryPiece_ParticleFX_5
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73b18c7d861c2464f8baed32ae71b626
+      internalID: -2094053950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THF_MemoryPiece_ParticleFX_6
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f852d5dbbd0774397a37214db2788124
+      internalID: 16628152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THF_MemoryPiece_ParticleFX_7
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dc79d4ac82fd4b0b9af0dc778344156
+      internalID: 1733028881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THF_MemoryPiece_ParticleFX_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80b5a3d8c0bf34a1c9c1e3577dd41dde
+      internalID: -532524993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: THF_MemoryPiece_ParticleFX_9
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c19f91e17b7f40d88955dc22773551c
+      internalID: -2133347709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e226afd5ff2cf444db50a0fd20816d2e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      THF_MemoryPiece_ParticleFX_0: 243414349
+      THF_MemoryPiece_ParticleFX_1: -1926256457
+      THF_MemoryPiece_ParticleFX_2: 1875849418
+      THF_MemoryPiece_ParticleFX_3: -131879316
+      THF_MemoryPiece_ParticleFX_4: 814550554
+      THF_MemoryPiece_ParticleFX_5: -2094053950
+      THF_MemoryPiece_ParticleFX_6: 16628152
+      THF_MemoryPiece_ParticleFX_7: 1733028881
+      THF_MemoryPiece_ParticleFX_8: -532524993
+      THF_MemoryPiece_ParticleFX_9: -2133347709
+      THF_MemoryPiece_ParticleFX_spritesheet_0: -8694540176187992519
+      THF_MemoryPiece_ParticleFX_spritesheet_1: -2987192490214252415
+      THF_MemoryPiece_ParticleFX_spritesheet_10: -2086513391505746210
+      THF_MemoryPiece_ParticleFX_spritesheet_100: 3113817001465021760
+      THF_MemoryPiece_ParticleFX_spritesheet_101: 224145995563123712
+      THF_MemoryPiece_ParticleFX_spritesheet_102: 1329113589955370621
+      THF_MemoryPiece_ParticleFX_spritesheet_103: 4593157119697307681
+      THF_MemoryPiece_ParticleFX_spritesheet_104: -4226479228926237266
+      THF_MemoryPiece_ParticleFX_spritesheet_105: 4068800763985702551
+      THF_MemoryPiece_ParticleFX_spritesheet_106: 1022881972164710830
+      THF_MemoryPiece_ParticleFX_spritesheet_107: -2508919427658519134
+      THF_MemoryPiece_ParticleFX_spritesheet_108: -2153746029020621148
+      THF_MemoryPiece_ParticleFX_spritesheet_109: 172957567404769990
+      THF_MemoryPiece_ParticleFX_spritesheet_11: 4422459952573897627
+      THF_MemoryPiece_ParticleFX_spritesheet_12: -4284361672946098574
+      THF_MemoryPiece_ParticleFX_spritesheet_13: 9136474260477319317
+      THF_MemoryPiece_ParticleFX_spritesheet_14: -4950708606598590128
+      THF_MemoryPiece_ParticleFX_spritesheet_15: 4313725437485408502
+      THF_MemoryPiece_ParticleFX_spritesheet_16: 8650190113360534657
+      THF_MemoryPiece_ParticleFX_spritesheet_17: -1810248513153637811
+      THF_MemoryPiece_ParticleFX_spritesheet_18: -8056746813656051576
+      THF_MemoryPiece_ParticleFX_spritesheet_19: 6630095803852087507
+      THF_MemoryPiece_ParticleFX_spritesheet_2: 168746457780617719
+      THF_MemoryPiece_ParticleFX_spritesheet_20: 6205732096686864641
+      THF_MemoryPiece_ParticleFX_spritesheet_21: -7548485932745824963
+      THF_MemoryPiece_ParticleFX_spritesheet_22: 8058254863222872255
+      THF_MemoryPiece_ParticleFX_spritesheet_23: 6876911844307178474
+      THF_MemoryPiece_ParticleFX_spritesheet_24: 8998525050290045021
+      THF_MemoryPiece_ParticleFX_spritesheet_25: 153071303753552142
+      THF_MemoryPiece_ParticleFX_spritesheet_26: -8986175889848115054
+      THF_MemoryPiece_ParticleFX_spritesheet_27: -6940825159352386568
+      THF_MemoryPiece_ParticleFX_spritesheet_28: 8994264320690507787
+      THF_MemoryPiece_ParticleFX_spritesheet_29: 8874405523748707577
+      THF_MemoryPiece_ParticleFX_spritesheet_3: 5168360332606181684
+      THF_MemoryPiece_ParticleFX_spritesheet_30: -8632316146104048588
+      THF_MemoryPiece_ParticleFX_spritesheet_31: 8155239155923185288
+      THF_MemoryPiece_ParticleFX_spritesheet_32: -7029738495961818626
+      THF_MemoryPiece_ParticleFX_spritesheet_33: 3912311388641301864
+      THF_MemoryPiece_ParticleFX_spritesheet_34: -9157788739853802996
+      THF_MemoryPiece_ParticleFX_spritesheet_35: -1007089953559618710
+      THF_MemoryPiece_ParticleFX_spritesheet_36: -2279109997016543716
+      THF_MemoryPiece_ParticleFX_spritesheet_37: 748644582233656543
+      THF_MemoryPiece_ParticleFX_spritesheet_38: 7909593772905834456
+      THF_MemoryPiece_ParticleFX_spritesheet_39: -2168543691571740323
+      THF_MemoryPiece_ParticleFX_spritesheet_4: 8905653068919601
+      THF_MemoryPiece_ParticleFX_spritesheet_40: 5010542020935614500
+      THF_MemoryPiece_ParticleFX_spritesheet_41: -915614604166684074
+      THF_MemoryPiece_ParticleFX_spritesheet_42: 7743494132113440798
+      THF_MemoryPiece_ParticleFX_spritesheet_43: 587712540800489502
+      THF_MemoryPiece_ParticleFX_spritesheet_44: -252340818699397740
+      THF_MemoryPiece_ParticleFX_spritesheet_45: -1677798874512829822
+      THF_MemoryPiece_ParticleFX_spritesheet_46: 9036365669765776042
+      THF_MemoryPiece_ParticleFX_spritesheet_47: -9144121427100076018
+      THF_MemoryPiece_ParticleFX_spritesheet_48: 5479700915257966215
+      THF_MemoryPiece_ParticleFX_spritesheet_49: 2517743436200664740
+      THF_MemoryPiece_ParticleFX_spritesheet_5: 1342285860106938270
+      THF_MemoryPiece_ParticleFX_spritesheet_50: -1896680615016808697
+      THF_MemoryPiece_ParticleFX_spritesheet_51: -3650754511780968359
+      THF_MemoryPiece_ParticleFX_spritesheet_52: 7513947413800757644
+      THF_MemoryPiece_ParticleFX_spritesheet_53: 7997271101182036094
+      THF_MemoryPiece_ParticleFX_spritesheet_54: -3842944433924402503
+      THF_MemoryPiece_ParticleFX_spritesheet_55: 4902135063882100407
+      THF_MemoryPiece_ParticleFX_spritesheet_56: 2838011647508735016
+      THF_MemoryPiece_ParticleFX_spritesheet_57: -136487956010180066
+      THF_MemoryPiece_ParticleFX_spritesheet_58: 5195852558293183412
+      THF_MemoryPiece_ParticleFX_spritesheet_59: 6364659421586062320
+      THF_MemoryPiece_ParticleFX_spritesheet_6: -5748978112987596541
+      THF_MemoryPiece_ParticleFX_spritesheet_60: -80198211999262297
+      THF_MemoryPiece_ParticleFX_spritesheet_61: 788618941707170551
+      THF_MemoryPiece_ParticleFX_spritesheet_62: 1389615947033584030
+      THF_MemoryPiece_ParticleFX_spritesheet_63: 7590835104036434939
+      THF_MemoryPiece_ParticleFX_spritesheet_64: 935021911838775325
+      THF_MemoryPiece_ParticleFX_spritesheet_65: -2004675683840448811
+      THF_MemoryPiece_ParticleFX_spritesheet_66: -6589424919214349510
+      THF_MemoryPiece_ParticleFX_spritesheet_67: 4692128924479813572
+      THF_MemoryPiece_ParticleFX_spritesheet_68: 8676397513479806066
+      THF_MemoryPiece_ParticleFX_spritesheet_69: -2410914747222012283
+      THF_MemoryPiece_ParticleFX_spritesheet_7: 4190054778790933972
+      THF_MemoryPiece_ParticleFX_spritesheet_70: 5975132516517509031
+      THF_MemoryPiece_ParticleFX_spritesheet_71: 1382936517291479808
+      THF_MemoryPiece_ParticleFX_spritesheet_72: -1427343125200716602
+      THF_MemoryPiece_ParticleFX_spritesheet_73: 7916898950181704040
+      THF_MemoryPiece_ParticleFX_spritesheet_74: 1243900691307852161
+      THF_MemoryPiece_ParticleFX_spritesheet_75: 8383107182274993954
+      THF_MemoryPiece_ParticleFX_spritesheet_76: -7914308243835764309
+      THF_MemoryPiece_ParticleFX_spritesheet_77: -4013824330981055
+      THF_MemoryPiece_ParticleFX_spritesheet_78: -2887721414805050673
+      THF_MemoryPiece_ParticleFX_spritesheet_79: 5383901908612311119
+      THF_MemoryPiece_ParticleFX_spritesheet_8: -3996551842488236323
+      THF_MemoryPiece_ParticleFX_spritesheet_80: 6261002883749173650
+      THF_MemoryPiece_ParticleFX_spritesheet_81: 158966825659077511
+      THF_MemoryPiece_ParticleFX_spritesheet_82: 1339527948653271653
+      THF_MemoryPiece_ParticleFX_spritesheet_83: -6276136177368366125
+      THF_MemoryPiece_ParticleFX_spritesheet_84: 4902641810106075216
+      THF_MemoryPiece_ParticleFX_spritesheet_85: -5985131277667493295
+      THF_MemoryPiece_ParticleFX_spritesheet_86: 474880491416277630
+      THF_MemoryPiece_ParticleFX_spritesheet_87: -6335763274428352225
+      THF_MemoryPiece_ParticleFX_spritesheet_88: -149770503781064322
+      THF_MemoryPiece_ParticleFX_spritesheet_89: -1553625882623752140
+      THF_MemoryPiece_ParticleFX_spritesheet_9: 2327216238142790304
+      THF_MemoryPiece_ParticleFX_spritesheet_90: -6039937598576405794
+      THF_MemoryPiece_ParticleFX_spritesheet_91: 7478924283910105287
+      THF_MemoryPiece_ParticleFX_spritesheet_92: -763281298809635712
+      THF_MemoryPiece_ParticleFX_spritesheet_93: 2459008706007261908
+      THF_MemoryPiece_ParticleFX_spritesheet_94: 1304409620466256622
+      THF_MemoryPiece_ParticleFX_spritesheet_95: -8478053910201207929
+      THF_MemoryPiece_ParticleFX_spritesheet_96: -3882090131368975882
+      THF_MemoryPiece_ParticleFX_spritesheet_97: -3272048134371974705
+      THF_MemoryPiece_ParticleFX_spritesheet_98: 1425291712192454699
+      THF_MemoryPiece_ParticleFX_spritesheet_99: -292144420514335764
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
